@@ -1,0 +1,17 @@
+# Suggested Viva Questions
+
+## Q1. Why did you use structures?
+
+To store multiple student details together.
+
+## Q2. Why is file handling used?
+
+To permanently save attendance records.
+
+## Q3. What is the advantage of this system?
+
+It reduces manual work and improves accuracy.
+
+## Q4. Which concepts are used in this project?
+
+Functions, arrays, loops, structures, and file handling.
